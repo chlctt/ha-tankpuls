@@ -1,5 +1,11 @@
 # TankPuls für Home Assistant
 
+> [!WARNING]
+> **Archiviert (Dezember 2026).** TankPuls bietet keinen anonymen API-Zugang mehr an: jede Abfrage ohne
+> Schlüssel endet mit HTTP 403, Schlüssel gibt es nur auf Antrag. Diese Integration wird deshalb nicht mehr
+> gepflegt. Nachfolger: **[TankeBilliger](https://github.com/BetaHydri/tankebilliger)** (HACS, Quellen
+> TankPuls, InfraNode und Tankerkönig).
+
 Kraftstoffpreise (Super E5, Super E10, Diesel) und Öffnungsstatus deutscher Tankstellen über die
 [TankPuls-API](https://api.tankpuls.de/docs). Funktional an die Core-Integration `tankerkoenig`
 angelehnt, aber unabhängig von der Tankerkönig-API.
